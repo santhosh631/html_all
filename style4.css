@@ -1,0 +1,302 @@
+/* ==========================================
+   GLOBAL STYLES & RESET
+   ========================================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+    padding-bottom: 60px;
+}
+.task-container {
+    background: #ffffff;
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 800px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+.task-title {
+    border-bottom: 2px solid #eee;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+
+/* ==========================================
+   MODULE 1: CSS SELECTORS & BASIC STYLING (1-5)
+   ========================================== */
+/* Task 1: Student Profile */
+.t1-profile {
+    background-color: #eef2f7;
+    border: 3px double #3498db;
+    padding: 20px;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+}
+.t1-profile h2 { color: #2c3e50; margin-bottom: 5px; }
+.t1-profile p { color: #555; font-size: 14px; }
+.t1-img { width: 120px; height: 120px; border-radius: 50%; margin: 10px 0; object-fit: cover; }
+
+/* Task 2: Online Resume */
+.t2-resume { background: #fafafa; border: 1px solid #ddd; padding: 20px; border-radius: 12px; }
+.t2-header h1 { color: #2c3e50; font-style: italic; }
+.t2-section { margin-top: 15px; border-top: 1px dashed #ccc; padding-top: 10px; }
+.t2-section h3 { color: #d35400; }
+.t2-section p { font-size: 15px; color: #444; }
+
+/* Task 3: Restaurant Menu */
+.t3-menu h2 { color: #27ae60; font-size: 28px; }
+.t3-item { padding: 10px; margin: 10px 0; background: #fff; border-left: 4px solid #27ae60; transition: background 0.3s; }
+.t3-item:hover { background: #e8f8f5; cursor: pointer; }
+.t3-item img { width: 60px; height: 60px; float: right; border-radius: 4px; }
+.t3-price { font-weight: bold; color: #e74c3c; }
+
+/* Task 4: Product Card */
+.t4-card { width: 260px; background: #fff; border: 1px solid #e1e8ed; border-radius: 8px; padding: 15px; text-align: center; margin: 0 auto; }
+.t4-card img { width: 100%; height: 180px; object-fit: cover; border-radius: 6px; }
+.t4-name { font-size: 18px; font-weight: bold; margin: 10px 0 5px; }
+.t4-price { color: #2ecc71; font-size: 16px; margin-bottom: 10px; }
+.t4-btn { background: #3498db; color: #fff; border: none; padding: 8px 15px; border-radius: 4px; cursor: pointer; }
+
+/* Task 5: Notice Board */
+.t5-board { background: #fef9e7; border: 2px solid #f39c12; padding: 15px; }
+.t5-notice { padding: 10px; margin-bottom: 10px; background: #fff; border-radius: 4px; border-left: 5px solid #7f8c8d; }
+.t5-notice.urgent { border-left-color: #c0392b; background: #fdebd0; }
+.t5-date { font-size: 12px; color: #7f8c8d; }
+
+/* ==========================================
+   MODULE 2: CSS BOX MODEL (6-10)
+   ========================================== */
+/* Task 6: Five Info Cards */
+.t6-card { width: 100%; height: auto; margin: 15px 0; padding: 20px; border: 2px solid #34495e; background: #ecf0f1; }
+
+/* Task 7: Business Card */
+.t7-bizcard { width: 350px; height: 200px; padding: 25px; margin: 0 auto; border: 1px solid #222; background: #2c3e50; color: #fff; border-radius: 4px; }
+.t7-logo { font-size: 24px; float: right; color: #1abc9c; }
+
+/* Task 8: Login Form */
+.t8-form { width: 300px; margin: 0 auto; padding: 30px; border: 1px solid #e1e8ed; border-radius: 10px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+.t8-input { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; border-radius: 5px; }
+
+/* Task 9: Event Invitation */
+.t9-invite { border: 4px double #9b59b6; padding: 25px; text-align: center; background: #faf5fc; margin: 0 auto; max-width: 400px; }
+
+/* Task 10: Pricing Card */
+.t10-pricing { width: 280px; margin: 0 auto; padding: 30px; border: 2px solid #1abc9c; border-radius: 8px; text-align: center; }
+.t10-price { font-size: 32px; font-weight: bold; margin: 15px 0; }
+
+/* ==========================================
+   MODULE 3: CSS POSITION (11-15)
+   ========================================== */
+/* Task 11: Fixed Nav */
+.t11-nav { position: fixed; top: 0; left: 0; width: 100%; background: #2c3e50; color: white; padding: 10px 20px; z-index: 9999; display: flex; justify-content: space-between; }
+.t11-spacer { height: 50px; } /* To prevent content layout overlap */
+
+/* Task 12: Back to Top Floating Button */
+.t12-top-btn { position: fixed; bottom: 20px; right: 20px; background: #e74c3c; color: white; width: 45px; height: 45px; border-radius: 50%; text-align: center; line-height: 45px; text-decoration: none; font-weight: bold; z-index: 999; box-shadow: 0 2px 10px rgba(0,0,0,0.2); }
+
+/* Task 13: Notification Badge */
+.t13-wrapper { position: relative; display: inline-block; font-size: 30px; margin: 10px; }
+.t13-badge { position: absolute; top: -5px; right: -5px; background: red; color: white; font-size: 12px; padding: 2px 6px; border-radius: 50%; font-family: sans-serif; }
+
+/* Task 14: Image Text Overlay */
+.t14-container { position: relative; width: 300px; margin: 0 auto; }
+.t14-container img { width: 100%; display: block; border-radius: 6px; }
+.t14-overlay { position: absolute; top: 20px; left: 20px; background: rgba(231, 76, 60, 0.9); color: white; padding: 5px 15px; font-weight: bold; transform: rotate(-5px); }
+
+/* Task 15: Sticky Navigation */
+.t15-sticky { position: -webkit-sticky; position: sticky; top: 50px; background: #16a085; color: white; padding: 10px; margin: 15px 0; z-index: 998; }
+
+/* ==========================================
+   MODULE 4: FLEXBOX (16-20)
+   ========================================== */
+/* Task 16: Responsive Nav */
+.t16-nav { display: flex; flex-direction: row; justify-content: space-between; background: #34495e; padding: 15px; color: white; }
+.t16-links { display: flex; gap: 15px; list-style: none; }
+.t16-links a { color: white; text-decoration: none; }
+@media (max-width: 600px) {
+    .t16-nav { flex-direction: column; text-align: center; gap: 10px; }
+    .t16-links { flex-direction: column; gap: 5px; }
+}
+
+/* Task 17: Service Cards */
+.t17-container { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+.t17-card { flex: 1 1 20%; min-width: 150px; background: #ecf0f1; padding: 15px; text-align: center; border-radius: 4px; }
+
+/* Task 18: Employee Profiles */
+.t18-container { display: flex; flex-wrap: wrap; gap: 15px; justify-content: center; }
+.t18-card { flex: 1 1 200px; max-width: 240px; background: #fff; border: 1px solid #ddd; padding: 15px; text-align: center; }
+.t18-card img { width: 80px; height: 80px; border-radius: 50%; object-fit: cover; }
+
+/* Task 19: Testimonial Section */
+.t19-container { display: flex; flex-wrap: wrap; gap: 20px; }
+.t19-item { flex: 1 1 calc(33.333% - 20px); background: #f9f9f9; padding: 15px; border-radius: 6px; box-shadow: inset 0 0 5px rgba(0,0,0,0.05); }
+
+/* Task 20: Footer */
+.t20-footer { display: flex; flex-wrap: wrap; justify-content: space-between; background: #2c3e50; color: #bdc3c7; padding: 30px 20px; gap: 20px; }
+.t20-col { flex: 1 1 200px; }
+.t20-col h4 { color: white; margin-bottom: 10px; }
+.t20-col ul { list-style: none; }
+.t20-col ul li a { color: #bdc3c7; text-decoration: none; }
+
+/* ==========================================
+   MODULE 5: CSS GRID (21-25)
+   ========================================== */
+/* Task 21: Photo Gallery Grid */
+.t21-grid { display: grid; gap: 10px; grid-template-columns: repeat(4, 1fr); }
+.t21-item { background: #34495e; height: 100px; border-radius: 4px; }
+@media (max-width: 900px) { .t21-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .t21-grid { grid-template-columns: 1fr; } }
+
+/* Task 22: Dashboard Layout */
+.t22-dash { display: grid; gap: 10px; grid-template-areas: 
+    "hd hd hd"
+    "sd main main"
+    "ft ft ft";
+}
+.t22-header { grid-area: hd; background: #34495e; color: white; padding: 10px; }
+.t22-sidebar { grid-area: sd; background: #7f8c8d; color: white; padding: 10px; min-height: 120px; }
+.t22-main { grid-area: main; background: #ecf0f1; padding: 10px; }
+.t22-footer { grid-area: ft; background: #2c3e50; color: white; padding: 10px; text-align: center; }
+
+/* Task 23: Magazine Layout */
+.t23-magazine { display: grid; gap: 15px; grid-template-columns: 2fr 1fr; }
+.t23-featured { background: #d5dbdb; padding: 20px; border-radius: 4px; }
+.t23-sidebar { display: grid; gap: 10px; }
+.t23-sub { background: #eaeded; padding: 10px; }
+@media (max-width: 768px) { .t23-magazine { grid-template-columns: 1fr; } }
+
+/* Task 24: Student Dashboard */
+.t24-grid { display: grid; gap: 15px; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
+.t24-widget { background: #ebf5fb; border: 1px solid #a9cce3; padding: 20px; border-radius: 6px; text-align: center; }
+
+/* Task 25: Admin Panel Grid */
+.t25-admin { display: grid; gap: 20px; grid-template-columns: 250px 1fr; }
+.t25-menu { background: #2c3e50; color: white; padding: 20px; }
+.t25-content { display: grid; gap: 15px; grid-template-columns: repeat(3, 1fr); }
+.t25-box { background: white; border: 1px solid #ddd; padding: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+@media (max-width: 768px) {
+    .t25-admin { grid-template-columns: 1fr; }
+    .t25-content { grid-template-columns: 1fr; }
+}
+
+/* ==========================================
+   MODULE 6: CSS ANIMATION (26-30)
+   ========================================== */
+/* Task 26: Loading Spinner */
+.t26-spinner { width: 40px; height: 40px; border: 4px solid #f3f3f3; border-top: 4px solid #3498db; border-radius: 50%; animation: spin 1s linear infinite; margin: 0 auto; }
+@keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+
+/* Task 27: Bouncing Ball */
+.t27-box { height: 150px; background: #f9f9f9; position: relative; border-bottom: 2px solid #333; }
+.t27-ball { width: 30px; height: 30px; background: #e74c3c; border-radius: 50%; position: absolute; left: 50%; transform: translateX(-50%); animation: bounce 0.6s ease-in-out infinite alternate; }
+@keyframes bounce { 0% { top: 20px; } 100% { top: 120px; } }
+
+/* Task 28: Rotating Logo */
+.t28-logo { width: 60px; height: 60px; background: #9b59b6; color: white; line-height: 60px; text-align: center; font-weight: bold; border-radius: 8px; margin: 0 auto; animation: rotateLogo 4s linear infinite; }
+@keyframes rotateLogo { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+
+/* Task 29: Animated Progress Bar */
+.t29-bar-bg { background: #e0e0e0; border-radius: 10px; height: 20px; width: 100%; overflow: hidden; }
+.t29-progress { background: #2ecc71; height: 100%; width: 0%; animation: fillBar 3s forwards ease-in-out infinite; }
+@keyframes fillBar { 0% { width: 0%; } 100% { width: 85%; } }
+
+/* Task 30: Typing Text Effect */
+.t30-typing { font-family: monospace; white-space: nowrap; overflow: hidden; border-right: 3px solid #333; width: 17ch; animation: typing 3s steps(17) infinite, blink 0.5s step-end infinite; }
+@keyframes typing { from { width: 0; } to { width: 17ch; } }
+@keyframes blink { from, to { border-color: transparent } 50% { border-color: black; } }
+
+/* ==========================================
+   MODULE 7: CSS TRANSFORM & TRANSITION (31-35)
+   ========================================== */
+/* Task 31: Image Zoom Hover */
+.t31-frame { width: 200px; height: 150px; overflow: hidden; margin: 0 auto; border-radius: 4px; }
+.t31-frame img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease; }
+.t31-frame:hover img { transform: scale(1.3); }
+
+/* Task 32: Rotating Card */
+.t32-card { width: 150px; height: 150px; background: #34495e; color: white; margin: 0 auto; display: flex; align-items: center; justify-content: center; transition: transform 0.6s; }
+.t32-card:hover { transform: rotateY(180deg); }
+
+/* Task 33: Button Hover Animation */
+.t33-btn { background: #2980b9; color: white; border: none; padding: 12px 24px; font-size: 16px; border-radius: 4px; cursor: pointer; transition: background 0.3s, transform 0.2s, box-shadow 0.3s; }
+.t33-btn:hover { background: #3498db; transform: scale(1.1); box-shadow: 0 5px 15px rgba(52, 152, 219, 0.4); }
+
+/* Task 34: Flipping Product Card */
+.t34-flip-card { background-color: transparent; width: 200px; height: 250px; perspective: 1000px; margin: 0 auto; }
+.t34-inner { position: relative; width: 100%; height: 100%; text-align: center; transition: transform 0.6s; transform-style: preserve-3d; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+.t34-flip-card:hover .t34-inner { transform: rotateY(180deg); }
+.t34-front, .t34-back { position: absolute; width: 100%; height: 100%; -webkit-backface-visibility: hidden; backface-visibility: hidden; border-radius: 8px; padding: 15px; }
+.t34-front { background-color: #fff; color: black; }
+.t34-back { background-color: #2c3e50; color: white; transform: rotateY(180deg); display: flex; flex-direction: column; justify-content: center; }
+
+/* Task 35: Image Gallery Enlarge */
+.t35-gallery { display: flex; gap: 10px; justify-content: center; }
+.t35-gallery img { width: 80px; height: 80px; object-fit: cover; transition: all 0.3s ease; border-radius: 4px; }
+.t35-gallery img:hover { transform: scale(1.4); box-shadow: 0 5px 10px rgba(0,0,0,0.2); z-index: 10; }
+
+/* ==========================================
+   MODULE 8: MEDIA QUERIES (36-40)
+   ========================================== */
+/* Task 36: Responsive Login Page */
+.t36-box { background: #fff; padding: 30px; width: 80%; margin: 0 auto; border: 1px solid #ccc; }
+@media (min-width: 768px) { .t36-box { width: 400px; } }
+
+/* Task 37: Responsive Product Gallery */
+.t37-gallery { display: grid; gap: 10px; grid-template-columns: repeat(5, 1fr); }
+.t37-item { background: #bdc3c7; height: 80px; border-radius: 4px; }
+@media (max-width: 1024px) { .t37-gallery { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 600px) { .t37-gallery { grid-template-columns: 1fr; } }
+
+/* Task 38: Responsive Portfolio */
+.t38-portfolio { display: flex; flex-direction: row; gap: 20px; }
+.t38-aside { flex: 1; background: #ddd; padding: 15px; }
+.t38-main { flex: 3; background: #eee; padding: 15px; }
+@media (max-width: 768px) { .t38-portfolio { flex-direction: column; } }
+
+/* Task 39: Responsive College Website */
+.t39-section { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
+.t39-col { background: #e8f4f8; padding: 15px; }
+@media (max-width: 800px) { .t39-section { grid-template-columns: 1fr; } }
+
+/* Task 40: Responsive Admin Dashboard */
+.t40-layout { display: flex; }
+.t40-sidebar { width: 200px; background: #222; color: #fff; min-height: 150px; padding: 15px; }
+.t40-main { flex: 1; background: #fafafa; padding: 15px; }
+@media (max-width: 600px) {
+    .t40-layout { flex-direction: column; }
+    .t40-sidebar { width: 100%; min-height: auto; }
+}
+
+/* ==========================================
+   MODULE 9: PSEUDO CLASSES & ELEMENTS (41-45)
+   ========================================== */
+/* Task 41: Nav Links State */
+.t41-link:link { color: #3498db; text-decoration: none; font-weight: bold; }
+.t41-link:visited { color: #9b59b6; }
+.t41-link:hover { color: #e74c3c; text-decoration: underline; }
+.t41-link:active { color: #2ecc71; }
+
+/* Task 42: Custom Button with ::before and ::after */
+.t42-btn { position: relative; background: #34495e; color: white; padding: 10px 25px; border: none; cursor: pointer; overflow: hidden; display: inline-block; }
+.t42-btn::before { content: '★ '; color: #f1c40f; }
+.t42-btn::after { content: ' ★'; color: #f1c40f; }
+
+/* Task 43 & 44: First Letter & Line Formatting */
+.t43-t44-text::first-letter { font-size: 36px; font-weight: bold; color: #e74c3c; float: left; margin-right: 5px; line-height: 1; }
+.t43-t44-text::first-line { font-weight: bold; color: #2c3e50; letter-spacing: 1px; }
+
+/* Task 45: Custom Checkbox using Pseudo Elements */
+.t45-label { position: relative; padding-left: 30px; cursor: pointer; display: inline-block; line-height: 20px; }
+.t45-label input { position: absolute; opacity: 0; cursor: pointer; height: 0; width: 0; }
+.t45-custom { position: absolute; top: 0; left: 0; height: 20px; width: 20px; background-color: #eee; border-radius: 4px; border: 1px solid #ccc; }
+.t45-label input:checked ~ .t45-custom { background-color: #2196F3; border-color: #2196F3; }
+.t45-custom::after { content: ""; position: absolute; display: none; }
+.t45-label input:checked ~ .t45-custom::after { display: block; }
+.t45-label .t45-custom::after { left: 6px; top: 2px; width: 5px; height: 10px; border: solid white; border-width: 0 2px 2px 0; transform: rotate(45deg); }
