@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Tasks 1-10</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            padding: 20px;
+            background: #f4f4f4;
+        }
+
+        h2 {
+            margin: 20px 0 10px;
+            color: #333;
+        }
+
+        section {
+            background: #fff;
+            padding: 20px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, .2);
+        }
+
+
+        .task1 {
+            display: flex;
+            gap: 20px;
+        }
+
+        .task1 div {
+            flex: 1;
+            height: 100px;
+            background: skyblue;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 20px;
+        }
+
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #222;
+            color: white;
+            padding: 15px;
+        }
+
+        .menu {
+            display: flex;
+            gap: 20px;
+        }
+
+        /* Task 3 */
+
+        .cards {
+            display: flex;
+            gap: 20px;
+        }
+
+        .card {
+            flex: 1;
+            border: 1px solid #ccc;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card button {
+            margin-top: 10px;
+            padding: 10px 20px;
+        }
+
+        /* Task 4 */
+
+        .gallery {
+            display: flex;
+            gap: 20px;
+        }
+
+        .gallery div {
+            width: 120px;
+            height: 120px;
+            background: orange;
+        }
+
+        /* Task 5 */
+
+        .pricing {
+            display: flex;
+            gap: 20px;
+        }
+
+        .plan {
+            flex: 1;
+            padding: 40px;
+            border: 2px solid #444;
+            text-align: center;
+            font-size: 22px;
+        }
+
+        /* Task 6 */
+
+        .vertical {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .vertical div {
+            height: 80px;
+            background: lightgreen;
+        }
+
+        /* Task 7 */
+
+        .columns {
+            display: flex;
+        }
+
+        .left {
+            width: 200px;
+            background: #444;
+            color: white;
+            padding: 20px;
+        }
+
+        .right {
+            flex: 1;
+            background: #ddd;
+            padding: 20px;
+        }
+
+        /* Task 8 */
+
+        .profile {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .profile img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+        }
+
+        /* Task 9 */
+
+        .center {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .center div {
+            width: 100px;
+            height: 100px;
+            background: red;
+        }
+
+        /* Task 10 */
+
+        .space {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .space div {
+            width: 100px;
+            height: 100px;
+            background: green;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h1>WFH-T1 Flexbox Tasks (1-10)</h1>
+
+    <section>
+
+        <h2>Task 1 - Five Equal Boxes</h2>
+
+        <div class="task1">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+            <div>5</div>
+        </div>
+
+    </section>
+
+    <section>
+
+        <h2>Task 2 - Navigation Bar</h2>
+
+        <nav>
+
+            <div><b>Logo</b></div>
+
+            <div class="menu">
+                <div>Home</div>
+                <div>About</div>
+                <div>Services</div>
+                <div>Contact</div>
+            </div>
+
+        </nav>
+
+    </section>
+
+    <section>
+
+        <h2>Task 3 - Three Cards</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="https://picsum.photos/300/200">
+                <h3>Card 1</h3>
+                <p>Description</p>
+                <button>Read More</button>
+            </div>
+
+            <div class="card">
+                <img src="https://picsum.photos/300/201">
+                <h3>Card 2</h3>
+                <p>Description</p>
+                <button>Read More</button>
+            </div>
+
+            <div class="card">
+                <img src="https://picsum.photos/300/202">
+                <h3>Card 3</h3>
+                <p>Description</p>
+                <button>Read More</button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section>
+
+        <h2>Task 4 - Horizontal Gallery</h2>
+
+        <div class="gallery">
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+
+    </section>
+
+    <section>
+
+        <h2>Task 5 - Pricing Plans</h2>
+
+        <div class="pricing">
+
+            <div class="plan">Basic</div>
+
+            <div class="plan">Standard</div>
+
+            <div class="plan">Premium</div>
+
+        </div>
+
+    </section>
+
+    <section>
+
+        <h2>Task 6 - Vertical Boxes</h2>
+
+        <div class="vertical">
+
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+
+        </div>
+
+    </section>
+
+    <section>
+
+        <h2>Task 7 - Two Columns</h2>
+
+        <div class="columns">
+
+            <div class="left">
+
+                <h3>Menu</h3>
+
+                <p>Home</p>
+
+                <p>About</p>
+
+                <p>Contact</p>
+
+            </div>
+
+            <div class="right">
+
+                <h2>Main Content</h2>
+
+                <p>This is the main content area.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section>
+
+        <h2>Task 8 - Profile</h2>
+
+        <div class="profile">
+
+            <img src="https://picsum.photos/150">
+
+            <h3>John Doe</h3>
+
+            <h4>Frontend Developer</h4>
+
+            <p>Passionate about HTML, CSS and JavaScript.</p>
+
+        </div>
+
+    </section>
+
+    <section>
+
+        <h2>Task 9 - justify-content:center</h2>
+
+        <div class="center">
+
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+
+        </div>
+
+    </section>
+
+    <section>
+
+        <h2>Task 10 - justify-content:space-between</h2>
+
+        <div class="space">
+
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+
+        </div>
+
+    </section>
+
+</body>
+
+</html>
+<section>
+
+    <h2>Task 11 - justify-content Values</h2>
+
+    <h3>flex-start</h3>
+    <div class="justify" style="justify-content:flex-start;">
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+    </div>
+
+    <h3>flex-end</h3>
+    <div class="justify" style="justify-content:flex-end;">
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+    </div>
+
+    <h3>center</h3>
+    <div class="justify" style="justify-content:center;">
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+    </div>
+
+    <h3>space-between</h3>
+    <div class="justify" style="justify-content:space-between;">
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+    </div>
+
+    <h3>space-around</h3>
+    <div class="justify" style="justify-content:space-around;">
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+    </div>
+
+    <h3>space-evenly</h3>
+    <div class="justify" style="justify-content:space-evenly;">
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+    </div>
+
+</section>
+
+<section>
+
+    <h2>Task 12 - Center Box</h2>
+
+    <div class="center-box">
+        <div>Box</div>
+    </div>
+
+</section>
+
+<section>
+
+    <h2>Task 13 - Align Items</h2>
+
+    <div class="align-demo">
+        <div class="h1">100</div>
+        <div class="h2">150</div>
+        <div class="h3">80</div>
+        <div class="h4">200</div>
+    </div>
+
+</section>
+
+<section>
+
+    <h2>Task 14 - Login Page</h2>
+
+    <div class="login-page">
+
+        <div class="login-card">
+
+            <input type="text" placeholder="Username">
+
+            <input type="password" placeholder="Password">
+
+            <button>Login</button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2>Task 15 - Flex Wrap</h2>
+
+    <div class="wrap-boxes">
+
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+        <div>8</div>
+
+        <div>9</div>
+        <div>10</div>
+        <div>11</div>
+        <div>12</div>
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2>Task 16 - Product Gallery</h2>
+
+    <div class="products">
+
+        <div class="product">
+            <img src="https://picsum.photos/200?1">
+            <h3>Product 1</h3>
+        </div>
+
+        <div class="product">
+            <img src="https://picsum.photos/200?2">
+            <h3>Product 2</h3>
+        </div>
+
+        <div class="product">
+            <img src="https://picsum.photos/200?3">
+            <h3>Product 3</h3>
+        </div>
+
+        <div class="product">
+            <img src="https://picsum.photos/200?4">
+            <h3>Product 4</h3>
+        </div>
+
+        <div class="product">
+            <img src="https://picsum.photos/200?5">
+            <h3>Product 5</h3>
+        </div>
+
+        <div class="product">
+            <img src="https://picsum.photos/200?6">
+            <h3>Product 6</h3>
+        </div>
+
+        <div class="product">
+            <img src="https://picsum.photos/200?7">
+            <h3>Product 7</h3>
+        </div>
+
+        <div class="product">
+            <img src="https://picsum.photos/200?8">
+            <h3>Product 8</h3>
+        </div>
+
+        <div class="product">
+            <img src="https://picsum.photos/200?9">
+            <h3>Product 9</h3>
+        </div>
+
+        <div class="product">
+            <img src="https://picsum.photos/200?10">
+            <h3>Product 10</h3>
+        </div>
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2>Task 17 - Photo Gallery</h2>
+
+    <div class="photos">
+
+        <img src="https://picsum.photos/150?1">
+        <img src="https://picsum.photos/150?2">
+        <img src="https://picsum.photos/150?3">
+        <img src="https://picsum.photos/150?4">
+        <img src="https://picsum.photos/150?5">
+        <img src="https://picsum.photos/150?6">
+        <img src="https://picsum.photos/150?7">
+        <img src="https://picsum.photos/150?8">
+        <img src="https://picsum.photos/150?9">
+        <img src="https://picsum.photos/150?10">
+        <img src="https://picsum.photos/150?11">
+        <img src="https://picsum.photos/150?12">
+        <img src="https://picsum.photos/150?13">
+        <img src="https://picsum.photos/150?14">
+        <img src="https://picsum.photos/150?15">
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2>Task 18 - Flex Grow</h2>
+
+    <div class="grow">
+
+        <div class="one"></div>
+
+        <div class="two"></div>
+
+        <div class="three"></div>
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2>Task 19 - Flex Basis</h2>
+
+    <div class="basis">
+
+        <div class="a"></div>
+
+        <div class="b"></div>
+
+        <div class="c"></div>
+
+        <div class="d"></div>
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2>Task 20 - Dashboard</h2>
+
+    <header style="background:#222;color:white;padding:20px;text-align:center;">
+        Header
+    </header>
+
+    <div class="dashboard">
+
+        <div class="sidebar">
+
+            <h3>Sidebar</h3>
+
+            <p>Home</p>
+
+            <p>Dashboard</p>
+
+            <p>Settings</p>
+
+            <p>Logout</p>
+
+        </div>
+
+        <div class="main-content">
+
+            <div class="dashboard-cards">
+
+                <div class="dashboard-card">Card 1</div>
+
+                <div class="dashboard-card">Card 2</div>
+
+                <div class="dashboard-card">Card 3</div>
+
+                <div class="dashboard-card">Card 4</div>
+
+            </div>
+
+            <table>
+
+                <tr>
+                    <th>Name</th>
+                    <th>Department</th>
+                </tr>
+
+                <tr>
+                    <td>John</td>
+                    <td>IT</td>
+                </tr>
+
+                <tr>
+                    <td>Alice</td>
+                    <td>HR</td>
+                </tr>
+
+                <tr>
+                    <td>David</td>
+                    <td>Finance</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <div class="footer">
+        Footer
+    </div>
+
+</section>

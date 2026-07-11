@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Practice</title>
+
+    <style>
+        /* Element Selectors */
+        h1{
+            color:red;
+            text-align:center;
+        }
+
+        p{
+            color:blue;
+            text-align:center;
+            font-size:18px;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        table{
+            border-collapse:collapse;
+            background-color:yellow;
+            margin-top:20px;
+        }
+
+        th{
+            border:1px solid brown;
+            color:black;
+            padding:10px;
+            text-align:center;
+        }
+
+        td{
+            border:1px solid brown;
+            color:blue;
+            padding:10px;
+            text-align:center;
+        }
+
+        button{
+            color:white;
+            background-color:orange;
+            padding:10px;
+            border:none;
+            border-radius:5px;
+        }
+
+        /* Class Selectors */
+        .highlight{
+            background-color:yellow;
+            color:black;
+        }
+
+        .form{
+            background-color:lightgrey;
+            width:300px;
+            padding:15px;
+        }
+
+        .card{
+            border:1px solid black;
+            padding:15px;
+            margin:10px;
+            box-shadow:2px 2px 5px gray;
+        }
+
+        .red-text{
+            color:red;
+            font-weight:bold;
+        }
+
+        /* ID Selector */
+        #title{
+            color:darkblue;
+            text-align:center;
+        }
+
+        header{
+            background-color:navy;
+            color:white;
+            text-align:center;
+            padding:15px;
+        }
+
+        nav{
+            background-color:black;
+            padding:10px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:15px;
+        }
+
+        footer{
+            background-color:gray;
+            color:white;
+            text-align:center;
+            padding:10px;
+            margin-top:20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 id="title">Welcome to CSS</h1>
+
+    <p style="color:green;">
+        My name is Bunny from Data Science Department
+    </p>
+
+    <button>Click Me</button>
+
+    <h2>Heading 2</h2>
+    <h3>Heading 3</h3>
+    <h4>Heading 4</h4>
+
+    <p>
+        This <span class="red-text">is</span> Bunny
+        Called as <span class="red-text">Santhosh from</span> MITS
+    </p>
+
+    <p>Good Morning Everyone</p>
+
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Dept</th>
+        </tr>
+
+        <tr>
+            <td>Bunny</td>
+            <td>20</td>
+            <td>CSD</td>
+        </tr>
+
+        <tr>
+            <td>Ammuu</td>
+            <td>20</td>
+            <td>CSD</td>
+        </tr>
+    </table>
+
+    <br>
+
+    <form class="form">
+        <label>Name</label><br>
+        <input type="text"><br><br>
+
+        <label>Age</label><br>
+        <input type="number"><br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+
+    <header>
+        <h2>MITS COLLEGE</h2>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Contact</a>
+        <a href="#">Admissions</a>
+    </nav>
+
+    <section>
+        <h2>Welcome to MITS</h2>
+        <p>Here we provide quality education.</p>
+    </section>
+
+    <div class="card">Card 1</div>
+    <div class="card">Card 2</div>
+    <div class="card">Card 3</div>
+
+    <footer>
+        <p>&copy; 2026 MITS College</p>
+    </footer>
+
+</body>
+</html>
